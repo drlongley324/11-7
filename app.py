@@ -10,6 +10,7 @@ st.set_page_config(page_title="Tied Column Designer", layout="wide")
 # Material / bar database
 # -------------------------------------------------
 BAR_DATA = {
+    "#3": {"db": 0.375, "A": 0.11},
     "#4": {"db": 0.500, "A": 0.20},
     "#5": {"db": 0.625, "A": 0.31},
     "#6": {"db": 0.750, "A": 0.44},
